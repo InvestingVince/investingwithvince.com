@@ -9,12 +9,10 @@
   ============================================================
   NEWSLETTER PAGE CONFIG — edit the values in this block.
   ============================================================
-  1. BEEHIIV_URL
-     Publication home: https://investingvince.beehiiv.com
-     On Subscribe, this page opens
-     https://investingvince.beehiiv.com/subscribe?email=<email>
-     beehiiv then opens the signup modal. If you later use a custom
-     domain, put that publication URL here instead.
+  1. BEEHIIV_MAGIC_LINK
+     beehiiv Magic Link base, without the email parameter:
+     https://magic.beehiiv.com/v1/dfa53d26-cb8c-4eb4-9adf-a0e5e32c4491
+     On Subscribe, this page opens that URL with ?email=<url-encoded email>.
 
   2. Hero image
      Swap both files, keeping the same names:
@@ -28,7 +26,7 @@
   ============================================================
 -->
 <script>
-  const BEEHIIV_URL = 'https://investingvince.beehiiv.com';
+  const BEEHIIV_MAGIC_LINK = 'https://magic.beehiiv.com/v1/dfa53d26-cb8c-4eb4-9adf-a0e5e32c4491';
 </script>
 
 <title>InvestingVince | Weekly company breakdowns</title>
@@ -250,11 +248,11 @@ alt=""></noscript>
     <div class="signup">
       <!--
         Default path: this form sends the visitor to
-        BEEHIIV_URL/subscribe?email=...
+        BEEHIIV_MAGIC_LINK?email=<url-encoded email>
         Embed path: paste the official beehiiv embed into #beehiiv-embed
         and hide #subscribe-form (add hidden or display:none).
       -->
-      <form class="form" id="subscribe-form" action="https://investingvince.beehiiv.com/subscribe" method="get" novalidate>
+      <form class="form" id="subscribe-form" action="https://magic.beehiiv.com/v1/dfa53d26-cb8c-4eb4-9adf-a0e5e32c4491" method="get" novalidate>
         <label class="sr-only" for="email">Email address</label>
         <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Type your email..." required>
         <button type="submit">Subscribe</button>
@@ -279,14 +277,12 @@ alt=""></noscript>
   var statusEl = document.getElementById('status');
 
   function subscribeUrl(email) {
-    var base = String(BEEHIIV_URL || '').replace(/\/+$/, '');
-    if (!/\/subscribe$/i.test(base)) base += '/subscribe';
-    var url = new URL(base);
+    var url = new URL(BEEHIIV_MAGIC_LINK);
     url.searchParams.set('email', email);
     return url.toString();
   }
 
-  form.action = String(BEEHIIV_URL || '').replace(/\/+$/, '') + '/subscribe';
+  form.action = BEEHIIV_MAGIC_LINK;
 
   form.addEventListener('submit', function (event) {
     event.preventDefault();
