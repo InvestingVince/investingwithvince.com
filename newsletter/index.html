@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FBFAF7">
+
+<!--
+  ============================================================
+  NEWSLETTER PAGE CONFIG — edit the values in this block.
+  ============================================================
+  1. beehiiv embed
+     Form ID: e93d0477-57ee-4ff7-80cf-654e7035e9f4
+     The loader script sits in the signup area below.
+     If beehiiv issues a new form, replace that script's
+     data-beehiiv-form value.
+
+  2. Hero image
+     Swap both files, keeping the same names:
+       newsletter/hero.webp  (preferred, about 600px square)
+       newsletter/hero.png   (fallback and Open Graph image)
+     A square image works best; the page crops it to a circle.
+
+  3. Copy
+     Edit the title, tagline, and consent line in the HTML below.
+     Search for COPY: to find each string.
+  ============================================================
+-->
+
+<title>InvestingVince | Weekly company breakdowns</title>
+<meta name="description" content="One company, five numbers, every week. Plain-English breakdowns of real businesses, plus the free Quiet Checklist when you join. Education only, not financial advice.">
+<link rel="canonical" href="https://investingwithvince.com/newsletter/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InvestingVince">
+<meta property="og:url" content="https://investingwithvince.com/newsletter/">
+<meta property="og:title" content="InvestingVince | Weekly company breakdowns">
+<meta property="og:description" content="One company, five numbers, every week. Plain-English breakdowns of real businesses, plus the free Quiet Checklist when you join.">
+<meta property="og:image" content="https://investingwithvince.com/newsletter/hero.png">
+<meta property="og:image:alt" content="InvestingVince newsletter">
+<meta property="og:locale" content="en_GB">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="InvestingVince | Weekly company breakdowns">
+<meta name="twitter:description" content="One company, five numbers, every week. Plain-English breakdowns of real businesses, plus the free Quiet Checklist when you join.">
+<meta name="twitter:image" content="https://investingwithvince.com/newsletter/hero.png">
+
+<!-- X (Twitter) Pixel -->
+<script>
+!function(e,t,n,s,u,a){e.twq||(s=e.twq=function(){s.exe?s.exe.apply(s,arguments):s.queue.push(arguments);
+},s.version='1.1',s.queue=[],u=t.createElement(n),u.async=!0,u.src='https://static.ads-twitter.com/uwt.js',
+a=t.getElementsByTagName(n)[0],a.parentNode.insertBefore(u,a))}(window,document,'script');
+twq('config','rdoqi');
+</script>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','517991158551582');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=517991158551582&ev=PageView&noscript=1"
+alt=""></noscript>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#FBFAF7;
+    --text:#25221E;
+    --muted:#514B44;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:var(--bg);color:var(--text)}
+  body{
+    min-height:100vh;
+    min-height:100dvh;
+    font-family:Inter,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+
+  .page{
+    min-height:100vh;
+    min-height:100dvh;
+    width:100%;
+    padding:36px 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+  }
+
+  .hero{
+    width:min(340px,74vw);
+    height:min(340px,74vw);
+    border-radius:50%;
+    overflow:hidden;
+    margin:0 0 28px;
+    flex-shrink:0;
+  }
+  .hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+
+  h1{
+    font-size:36px;
+    line-height:1.2;
+    letter-spacing:-.8px;
+    font-weight:700;
+    margin-bottom:18px;
+    color:var(--text);
+  }
+
+  .tagline{
+    color:var(--muted);
+    font-size:19px;
+    line-height:1.5;
+    max-width:570px;
+    font-weight:400;
+    text-wrap:balance;
+  }
+
+  .signup{
+    width:100%;
+    max-width:492px;
+    margin-top:42px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .beehiiv-embed{
+    width:100%;
+    display:flex;
+    justify-content:center;
+  }
+  .beehiiv-embed iframe{
+    max-width:100%;
+    border:0;
+  }
+
+  .consent{
+    margin-top:32px;
+    font-size:15px;
+    line-height:1.5;
+    color:var(--muted);
+  }
+
+  .skip{
+    margin-top:32px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+    color:var(--text);
+    background:rgba(0,0,0,.045);
+    border-radius:8px;
+    padding:10px 22px;
+    font-size:17px;
+    font-weight:600;
+    text-decoration:none;
+  }
+  .skip:hover{background:rgba(0,0,0,.08)}
+  .skip svg{display:block}
+
+  @media (max-width:560px){
+    .page{padding:32px 12px 40px;justify-content:flex-start}
+    .hero{width:min(240px,70vw);height:min(240px,70vw);margin:16px 0 24px}
+    h1{font-size:30px}
+    .tagline{font-size:17px}
+    .signup{margin-top:32px}
+    .consent{margin-top:24px;font-size:14px}
+    .skip{margin-top:24px}
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <div class="hero">
+      <!-- HERO: replace newsletter/hero.webp and newsletter/hero.png to swap this image -->
+      <picture>
+        <source srcset="hero.webp" type="image/webp">
+        <img src="hero.png" alt="InvestingVince" width="340" height="340">
+      </picture>
+    </div>
+
+    <!-- COPY: title -->
+    <h1>InvestingVince</h1>
+
+    <!-- COPY: tagline -->
+    <p class="tagline">One company, five numbers, every week. Plain-English breakdowns of real businesses, plus the free Quiet Checklist when you join.</p>
+
+    <div class="signup">
+      <div class="beehiiv-embed" id="beehiiv-embed">
+        <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="e93d0477-57ee-4ff7-80cf-654e7035e9f4"></script>
+      </div>
+
+      <!-- COPY: consent -->
+      <p class="consent">By subscribing, you agree to receive emails from InvestingVince. Unsubscribe anytime. Education only, not financial advice.</p>
+    </div>
+
+    <a class="skip" href="/">No thanks <svg width="9" height="15" viewBox="0 0 9 15" fill="none" aria-hidden="true"><path d="M1.5 1.5l5.5 6-5.5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </main>
+
+<script>
+(function () {
+  var leadFired = false;
+
+  window.addEventListener('message', function (event) {
+    if (event.origin !== 'https://subscribe-forms.beehiiv.com') return;
+    var data = event.data;
+    if (!data || typeof data !== 'object') return;
+    if (data.type !== 'beehiiv:submitted' && data.type !== 'beehiiv:success-toast') return;
+    if (leadFired) return;
+    leadFired = true;
+    try { if (window.fbq) fbq('track', 'Lead'); } catch (e) {}
+  });
+})();
+</script>
+<script type="text/javascript" async src="https://subscribe-forms.beehiiv.com/attribution.js"></script>
+</body>
+</html>
